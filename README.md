@@ -1,2 +1,0 @@
-"# tuntuntunsaxur" 
-"# labakasaturn" 
